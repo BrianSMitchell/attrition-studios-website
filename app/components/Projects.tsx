@@ -27,10 +27,10 @@ const projects: Project[] = [
     category: "Web Development"
   },
   {
-    title: "Attrition Game",
-    description: "An immersive browser-based empire-building strategy game. Players manage resources, expand territories, and compete in a persistent online world. Features real-time gameplay and strategic depth.",
+    title: "Attrition",
+    description: "Build your first base, scout nearby systems and command fleets in a persistent multiplayer galaxy. Play the beta on Windows or an Apple silicon Mac running macOS 13 or later.",
     tech: ["Game Development", "Real-time Systems", "User Authentication"],
-    link: "https://www.attritiongame.dev",
+    link: "https://attritiongame.dev",
     status: "Live",
     category: "Game Development"
   },

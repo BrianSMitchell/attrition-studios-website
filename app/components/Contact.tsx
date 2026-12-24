@@ -234,12 +234,12 @@ export default function Contact() {
                   → Echo Valley Winery
                 </a>
                 <a
-                  href="https://www.attritiongame.dev"
+                  href="https://attritiongame.dev"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="block text-neon-cyan hover:text-neon-pink transition-colors"
                 >
-                  → Attrition Game
+                  → Attrition
                 </a>
               </div>
             </div>

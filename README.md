@@ -121,7 +121,7 @@ No environment variables required for basic deployment. Contact form functionali
 ## 🎯 Featured Projects
 
 1. **Echo Valley Winery** - Restaurant website ([echovalleywine.com](https://www.echovalleywine.com))
-2. **Attrition Game** - Browser-based strategy game ([attritiongame.dev](https://www.attritiongame.dev))
+2. **Attrition** - Persistent multiplayer space strategy game for Windows and Apple silicon Macs ([attritiongame.dev](https://attritiongame.dev))
 3. **Food Costing Software** - Restaurant management tool
 4. **Point of Sale System** - Custom POS for hospitality (in development)
 

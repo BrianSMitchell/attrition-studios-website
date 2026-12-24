@@ -58,12 +58,12 @@ export default function Footer() {
               </li>
               <li>
                 <a
-                  href="https://www.attritiongame.dev"
+                  href="https://attritiongame.dev"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-gray-400 hover:text-neon-cyan transition-colors"
                 >
-                  Attrition Game →
+                  Attrition →
                 </a>
               </li>
             </ul>
